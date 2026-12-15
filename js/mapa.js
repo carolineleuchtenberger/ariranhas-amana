@@ -38,7 +38,7 @@
       var c = L.circle([a.lat, a.lon], {
         radius: a.raio, color: '#ffffff', weight: meu ? 3 : 1.5, fillColor: g.cor, fillOpacity: meu ? 0.45 : 0.6
       }).addTo(map);
-      bounds.extend(c.getBounds());
+      bounds.extend(L.latLng(a.lat, a.lon).toBounds(a.raio * 2));
       if (!naPagina) {
         c.bindTooltip('<b>' + g.code + '</b> · ' + g.nome + '<br>' + g.n + ' indivíduos · clique para abrir', { sticky: true });
         c.on('click', function () { window.location.href = base + g.code + '.html'; });
