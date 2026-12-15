@@ -1,5 +1,5 @@
 // Contador de acessos (GoatCounter). Para ligar, escreva entre as aspas o código da conta em goatcounter.com.
-var GOATCOUNTER = "";
+var GOATCOUNTER = "carolineleuchtenberger";
 if (GOATCOUNTER && location.hostname.indexOf("github.io") >= 0) {
   var s = document.createElement("script");
   s.async = true; s.src = "https://gc.zgo.at/count.js";
